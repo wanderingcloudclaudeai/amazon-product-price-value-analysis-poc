@@ -1,0 +1,48 @@
+# =============================================================================
+# File:     .github/workflows/pages.yml
+# Version:  1.0.0
+# Created:  2026-12-14T22:46:19-04:00
+# Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created)
+# Version history:
+#   1.0.0  2026-12-14T22:46:19-04:00  Checks on every pull request; deploy to Pages only from main.
+# =============================================================================
+name: Test and deploy site
+on:
+  pull_request:                 # run checks on every proposed change (brief 4.6, 4.9)
+  push:
+    branches: [main]            # deploy only after a reviewed merge to main
+  workflow_dispatch:            # allow a manual run
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 -m unittest discover -s tests -v   # data, file and page checks
+      - run: node tests/test_app.js                     # page logic checks
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: deployment
+        uses: actions/deploy-pages@v4
+# Last updated: 2026-12-14T22:46:19-04:00 | Version 1.0.0
+# Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created)

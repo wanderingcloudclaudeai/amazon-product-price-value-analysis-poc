@@ -1,0 +1,11 @@
+{
+  "_comment": "Version record for amazon-product-price-value-analysis-poc. Created 2026-12-14T22:46:19-04:00. Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created). Last updated 2026-12-14T22:46:19-04:00.",
+  "version": "1.0.0",
+  "data_format_version": "1.0.0",
+  "released": "2026-12-14T22:46:19-04:00",
+  "analysis_date": "2026-12-14",
+  "copyright": "Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created)",
+  "history": [
+    {"version": "1.0.0", "date": "2026-12-14T22:46:19-04:00", "summary": "First slice: 6 SSDs and 6 PCIe x16 video cards, product pages, price history, spider graphs, best-value filter, settings, price history compare page, tests and change log."}
+  ]
+}
