@@ -1,6 +1,6 @@
 # File: data/raw/price_points.csv
-# Version: 1.0.0 (data format version 1.0.0)
-# Version history: 1.0.0 2026-12-14T22:46:19-04:00 first slice
+# Version: 1.0.1 (data format version 1.0.0)
+# Version history: 1.0.0 2026-12-14T22:46:19-04:00 first slice | 1.0.1 2026-12-15T07:27:26-04:00 added 3 current-price changes seen on basketprice.com (Amazon US)
 # Created: 2026-12-14T22:46:19-04:00
 # Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created)
 # Each row is one dated price change on Amazon US as listed by the pricehistory.app tracker page named in products.csv (price_source_url). The tracker says its list may be incomplete.
@@ -390,5 +390,8 @@ SSD-004,2026-01-18,149.99,103.99
 SSD-004,2026-01-11,239.95,199.00
 SSD-004,2025-12-24,109.49,103.99
 SSD-004,2025-12-17,116.99,103.99
-# Last updated: 2026-12-14T22:46:19-04:00
+SSD-002,2026-12-14,362.00,379.99
+SSD-003,2026-12-15,234.90,284.95
+GPU-002,2026-12-15,994.99,1034.99
+# Last updated: 2026-12-15T07:27:26-04:00
 # Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created)

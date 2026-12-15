@@ -1,11 +1,20 @@
 {
-  "_comment": "Version record for amazon-product-price-value-analysis-poc. Created 2026-12-14T22:46:19-04:00. Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created). Last updated 2026-12-14T22:46:19-04:00.",
-  "version": "1.0.0",
+  "_comment": "Version record for amazon-product-price-value-analysis-poc. Created 2026-12-14T22:46:19-04:00. Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created). Last updated 2026-12-15T07:27:26-04:00.",
+  "version": "1.0.1",
   "data_format_version": "1.0.0",
-  "released": "2026-12-14T22:46:19-04:00",
-  "analysis_date": "2026-12-14",
+  "released": "2026-12-15T07:27:26-04:00",
+  "analysis_date": "2026-12-15",
   "copyright": "Copyright 2026 Naresh Seegobin www.nareshseegobin.com (ClaudeAI assisted created)",
   "history": [
-    {"version": "1.0.0", "date": "2026-12-14T22:46:19-04:00", "summary": "First slice: 6 SSDs and 6 PCIe x16 video cards, product pages, price history, spider graphs, best-value filter, settings, price history compare page, tests and change log."}
+    {
+      "version": "1.0.0",
+      "date": "2026-12-14T22:46:19-04:00",
+      "summary": "First slice: 6 SSDs and 6 PCIe x16 video cards, product pages, price history, spider graphs, best-value filter, settings, price history compare page, tests and change log."
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-12-15T07:27:26-04:00",
+      "summary": "Refreshed current prices from basketprice.com Amazon US pages: SSD 002 $379.99, SSD 003 $284.95, GPU 002 $1,034.99; SSD 001 confirmed at $379.74. Analysis date moved to 2026-12-15."
+    }
   ]
 }
